@@ -1,0 +1,32 @@
+# MAP: map1_corridor.txt
+
+LOOP INFINITE
+  IF EXIT
+    BREAK
+  END
+  IF KEY
+    PICK
+    SET FLAG
+  END
+  IF FLAG
+    IF DOOR
+      OPEN,
+      CLEAR FLAG
+      BREAK
+    END
+  END
+  IF FRONT
+    MOVE
+  ELSE
+    LEFT
+    IF FRONT
+      MOVE
+    ELSE
+      RIGHT
+      RIGHT
+      IF FRONT
+        MOVE
+      END
+    END
+  END
+END

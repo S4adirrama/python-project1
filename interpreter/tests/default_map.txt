@@ -1,0 +1,13 @@
+#####
+#RKD#
+#...#
+#..E#
+#####
+
+# Legend:
+# R = Robot (starting position)
+# K = Key
+# D = Door
+# E = Exit
+# # = Wall
+# . = Empty space
